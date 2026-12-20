@@ -1,0 +1,30 @@
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+dist-ssr
+.next
+.vercel
+*.local
+
+# Environment files
+.env
+.env.*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Raw unreferenced local source files at project root (production copies live in public/)
+/*.jpg
+/*.jpeg
+/*.png
+/*.pdf
